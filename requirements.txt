@@ -1,0 +1,17 @@
+streamlit
+openai
+langchain
+langchain-openai
+python-dotenv
+plotly
+pandas
+numpy
+sqlite3
+transformers
+torch
+librosa
+streamlit-mic-recorder
+pydantic
+scikit-learn
+PyPDF2
+python-multipart
